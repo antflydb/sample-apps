@@ -1,0 +1,541 @@
+[
+  {
+    "name": "Apple",
+    "ticker": "AAPL",
+    "sector": "Consumer electronics",
+    "aliases": [
+      "Apple"
+    ],
+    "weak_aliases": [],
+    "description": "Apple designs the iPhone, Mac, iPad and Apple Watch, along with the operating systems they run. It also sells services such as the App Store, iCloud, Apple Music and Apple Pay, and designs its own processors."
+  },
+  {
+    "name": "Microsoft",
+    "ticker": "MSFT",
+    "sector": "Software and cloud",
+    "aliases": [
+      "Microsoft"
+    ],
+    "weak_aliases": [],
+    "description": "Microsoft makes Windows, the Office productivity suite and the Azure cloud platform. It also owns LinkedIn, GitHub and the Xbox gaming business."
+  },
+  {
+    "name": "Nvidia",
+    "ticker": "NVDA",
+    "sector": "Semiconductors",
+    "aliases": [
+      "Nvidia"
+    ],
+    "weak_aliases": [],
+    "description": "Nvidia designs graphics processors and the software around them. Its chips are widely used to train and run artificial intelligence models, and in gaming, visualization and automotive systems."
+  },
+  {
+    "name": "Alphabet",
+    "ticker": "GOOGL",
+    "sector": "Internet services",
+    "aliases": [
+      "Alphabet",
+      "Google"
+    ],
+    "weak_aliases": [],
+    "description": "Alphabet is the parent company of Google, whose businesses include Search, YouTube, Android, Chrome and Google Cloud. It also owns Waymo, which develops self-driving vehicles."
+  },
+  {
+    "name": "Amazon",
+    "ticker": "AMZN",
+    "sector": "E-commerce and cloud",
+    "aliases": [
+      "Amazon",
+      "Amazon Web Services",
+      "AWS"
+    ],
+    "weak_aliases": [],
+    "description": "Amazon runs one of the world's largest online stores and the logistics network behind it. Its Amazon Web Services division rents computing, storage and databases to other companies."
+  },
+  {
+    "name": "Meta Platforms",
+    "ticker": "META",
+    "sector": "Social media",
+    "aliases": [
+      "Meta Platforms",
+      "Meta",
+      "Facebook"
+    ],
+    "weak_aliases": [],
+    "description": "Meta Platforms operates Facebook, Instagram, WhatsApp and Messenger, and earns most of its revenue from advertising. It also builds virtual and mixed reality headsets."
+  },
+  {
+    "name": "Berkshire Hathaway",
+    "ticker": "BRK.B",
+    "sector": "Conglomerate",
+    "aliases": [
+      "Berkshire Hathaway"
+    ],
+    "weak_aliases": [
+      "Berkshire"
+    ],
+    "description": "Berkshire Hathaway is a holding company based in Omaha. It owns insurers such as GEICO, the BNSF railroad, utilities and manufacturers, and holds large stakes in public companies."
+  },
+  {
+    "name": "Broadcom",
+    "ticker": "AVGO",
+    "sector": "Semiconductors and software",
+    "aliases": [
+      "Broadcom"
+    ],
+    "weak_aliases": [],
+    "description": "Broadcom designs chips for networking, broadband, storage and wireless communication, including custom processors for data centers. It also sells infrastructure software, including VMware."
+  },
+  {
+    "name": "Tesla",
+    "ticker": "TSLA",
+    "sector": "Automotive and energy",
+    "aliases": [
+      "Tesla"
+    ],
+    "weak_aliases": [],
+    "description": "Tesla builds electric cars and the batteries and software that go into them. It also sells solar products and large battery systems for homes and power grids."
+  },
+  {
+    "name": "Eli Lilly",
+    "ticker": "LLY",
+    "sector": "Pharmaceuticals",
+    "aliases": [
+      "Eli Lilly"
+    ],
+    "weak_aliases": [
+      "Lilly"
+    ],
+    "description": "Eli Lilly is a pharmaceutical company based in Indianapolis. It develops medicines for diabetes, obesity, cancer and immune disorders."
+  },
+  {
+    "name": "JPMorgan Chase",
+    "ticker": "JPM",
+    "sector": "Banking",
+    "aliases": [
+      "JPMorgan Chase",
+      "JPMorgan",
+      "J.P. Morgan"
+    ],
+    "weak_aliases": [
+      "Chase"
+    ],
+    "description": "JPMorgan Chase is the largest bank in the United States by assets. It offers consumer banking under the Chase name, along with investment banking, commercial banking and asset management."
+  },
+  {
+    "name": "Walmart",
+    "ticker": "WMT",
+    "sector": "Retail",
+    "aliases": [
+      "Walmart",
+      "Wal-Mart"
+    ],
+    "weak_aliases": [],
+    "description": "Walmart operates discount stores, supercenters and grocery stores, as well as Sam's Club warehouse stores. It is the largest retailer in the world by revenue."
+  },
+  {
+    "name": "Visa",
+    "ticker": "V",
+    "sector": "Payments",
+    "aliases": [
+      "Visa"
+    ],
+    "weak_aliases": [],
+    "description": "Visa runs a global network that processes card payments between banks, merchants and cardholders. It does not issue cards or lend money itself."
+  },
+  {
+    "name": "Exxon Mobil",
+    "ticker": "XOM",
+    "sector": "Oil and gas",
+    "aliases": [
+      "Exxon Mobil",
+      "ExxonMobil",
+      "Exxon"
+    ],
+    "weak_aliases": [],
+    "description": "Exxon Mobil explores for, produces and refines oil and natural gas, and makes fuels, lubricants and chemicals."
+  },
+  {
+    "name": "Mastercard",
+    "ticker": "MA",
+    "sector": "Payments",
+    "aliases": [
+      "Mastercard",
+      "Master Card"
+    ],
+    "weak_aliases": [],
+    "description": "Mastercard operates a payment network that connects banks, merchants and cardholders around the world. It also sells fraud detection and data services."
+  },
+  {
+    "name": "UnitedHealth Group",
+    "ticker": "UNH",
+    "sector": "Health insurance and services",
+    "aliases": [
+      "UnitedHealth Group",
+      "UnitedHealth",
+      "United Health"
+    ],
+    "weak_aliases": [],
+    "description": "UnitedHealth Group is a health care company with two main parts: UnitedHealthcare, which sells health insurance, and Optum, which provides care, pharmacy services and health technology."
+  },
+  {
+    "name": "Oracle",
+    "ticker": "ORCL",
+    "sector": "Software and cloud",
+    "aliases": [
+      "Oracle"
+    ],
+    "weak_aliases": [],
+    "description": "Oracle sells database software, business applications and cloud infrastructure. Its products include the Oracle Database, Fusion applications and NetSuite."
+  },
+  {
+    "name": "Costco",
+    "ticker": "COST",
+    "sector": "Retail",
+    "aliases": [
+      "Costco"
+    ],
+    "weak_aliases": [],
+    "description": "Costco runs membership warehouse stores that sell a limited range of goods in bulk at low margins. Much of its profit comes from membership fees."
+  },
+  {
+    "name": "Procter & Gamble",
+    "ticker": "PG",
+    "sector": "Consumer goods",
+    "aliases": [
+      "Procter & Gamble",
+      "Procter and Gamble",
+      "P&G"
+    ],
+    "weak_aliases": [],
+    "description": "Procter & Gamble makes household and personal care products. Its brands include Tide, Pampers, Gillette, Crest and Bounty."
+  },
+  {
+    "name": "Johnson & Johnson",
+    "ticker": "JNJ",
+    "sector": "Pharmaceuticals and medical devices",
+    "aliases": [
+      "Johnson & Johnson",
+      "Johnson and Johnson",
+      "J&J"
+    ],
+    "weak_aliases": [],
+    "description": "Johnson & Johnson develops prescription medicines and medical devices, including products for surgery, orthopedics and cardiovascular care."
+  },
+  {
+    "name": "Home Depot",
+    "ticker": "HD",
+    "sector": "Home improvement retail",
+    "aliases": [
+      "Home Depot"
+    ],
+    "weak_aliases": [],
+    "description": "Home Depot is the largest home improvement retailer in the United States. It sells tools, building materials, appliances and garden supplies to homeowners and professional contractors."
+  },
+  {
+    "name": "Netflix",
+    "ticker": "NFLX",
+    "sector": "Streaming entertainment",
+    "aliases": [
+      "Netflix"
+    ],
+    "weak_aliases": [],
+    "description": "Netflix is a subscription streaming service for films, series and games. It produces much of its own programming and operates in most countries."
+  },
+  {
+    "name": "AbbVie",
+    "ticker": "ABBV",
+    "sector": "Pharmaceuticals",
+    "aliases": [
+      "AbbVie"
+    ],
+    "weak_aliases": [],
+    "description": "AbbVie is a biopharmaceutical company that was separated from Abbott Laboratories in 2013. It develops medicines for immune disorders, cancer and neurological conditions."
+  },
+  {
+    "name": "Bank of America",
+    "ticker": "BAC",
+    "sector": "Banking",
+    "aliases": [
+      "Bank of America",
+      "BofA"
+    ],
+    "weak_aliases": [],
+    "description": "Bank of America is one of the largest banks in the United States. It serves consumers and businesses, and owns the Merrill wealth management business."
+  },
+  {
+    "name": "Coca-Cola",
+    "ticker": "KO",
+    "sector": "Beverages",
+    "aliases": [
+      "Coca-Cola",
+      "Coke"
+    ],
+    "weak_aliases": [],
+    "description": "Coca-Cola makes concentrates and syrups for soft drinks, which bottling partners turn into finished beverages. Its brands include Coca-Cola, Sprite, Fanta and Minute Maid."
+  },
+  {
+    "name": "Salesforce",
+    "ticker": "CRM",
+    "sector": "Enterprise software",
+    "aliases": [
+      "Salesforce"
+    ],
+    "weak_aliases": [],
+    "description": "Salesforce sells cloud software for sales, customer service and marketing teams. It also owns Slack, Tableau and MuleSoft."
+  },
+  {
+    "name": "Chevron",
+    "ticker": "CVX",
+    "sector": "Oil and gas",
+    "aliases": [
+      "Chevron"
+    ],
+    "weak_aliases": [],
+    "description": "Chevron produces oil and natural gas, and refines and sells fuels, lubricants and petrochemicals."
+  },
+  {
+    "name": "Merck",
+    "ticker": "MRK",
+    "sector": "Pharmaceuticals",
+    "aliases": [
+      "Merck"
+    ],
+    "weak_aliases": [],
+    "description": "Merck develops prescription medicines and vaccines, as well as animal health products. Outside the United States and Canada it trades as MSD."
+  },
+  {
+    "name": "Cisco",
+    "ticker": "CSCO",
+    "sector": "Networking",
+    "aliases": [
+      "Cisco",
+      "Cisco Systems"
+    ],
+    "weak_aliases": [],
+    "description": "Cisco makes the routers, switches and security products that networks are built from. It also sells collaboration tools such as Webex and owns Splunk."
+  },
+  {
+    "name": "Wells Fargo",
+    "ticker": "WFC",
+    "sector": "Banking",
+    "aliases": [
+      "Wells Fargo"
+    ],
+    "weak_aliases": [],
+    "description": "Wells Fargo is a bank based in San Francisco. It provides consumer and commercial banking, mortgages, and investment services."
+  },
+  {
+    "name": "PepsiCo",
+    "ticker": "PEP",
+    "sector": "Food and beverages",
+    "aliases": [
+      "PepsiCo",
+      "Pepsi"
+    ],
+    "weak_aliases": [],
+    "description": "PepsiCo makes soft drinks and snack foods. Its brands include Pepsi, Gatorade, Lay's, Doritos and Quaker."
+  },
+  {
+    "name": "AMD",
+    "ticker": "AMD",
+    "sector": "Semiconductors",
+    "aliases": [
+      "AMD",
+      "Advanced Micro Devices"
+    ],
+    "weak_aliases": [],
+    "description": "AMD designs processors and graphics chips for personal computers, game consoles and data centers. Its product lines include Ryzen, EPYC and Radeon."
+  },
+  {
+    "name": "McDonald's",
+    "ticker": "MCD",
+    "sector": "Restaurants",
+    "aliases": [
+      "McDonald's"
+    ],
+    "weak_aliases": [],
+    "description": "McDonald's is a fast food chain whose restaurants are mostly run by franchisees. It is known for hamburgers, French fries and breakfast items."
+  },
+  {
+    "name": "Thermo Fisher Scientific",
+    "ticker": "TMO",
+    "sector": "Laboratory equipment",
+    "aliases": [
+      "Thermo Fisher Scientific",
+      "Thermo Fisher"
+    ],
+    "weak_aliases": [],
+    "description": "Thermo Fisher Scientific supplies laboratories with instruments, reagents, consumables and software. Its customers include drug makers, hospitals and universities."
+  },
+  {
+    "name": "Adobe",
+    "ticker": "ADBE",
+    "sector": "Software",
+    "aliases": [
+      "Adobe"
+    ],
+    "weak_aliases": [],
+    "description": "Adobe makes creative and document software, including Photoshop, Illustrator, Premiere Pro and Acrobat. It also sells marketing and analytics tools."
+  },
+  {
+    "name": "Linde",
+    "ticker": "LIN",
+    "sector": "Industrial gases",
+    "aliases": [
+      "Linde"
+    ],
+    "weak_aliases": [],
+    "description": "Linde produces and distributes industrial gases such as oxygen, nitrogen, argon and hydrogen. It also designs and builds gas processing plants."
+  },
+  {
+    "name": "IBM",
+    "ticker": "IBM",
+    "sector": "Technology and consulting",
+    "aliases": [
+      "IBM"
+    ],
+    "weak_aliases": [],
+    "description": "IBM sells hybrid cloud software, mainframe computers and consulting services. It owns Red Hat, which makes enterprise open source software."
+  },
+  {
+    "name": "GE Aerospace",
+    "ticker": "GE",
+    "sector": "Aerospace",
+    "aliases": [
+      "GE Aerospace",
+      "General Electric"
+    ],
+    "weak_aliases": [
+      "GE"
+    ],
+    "description": "GE Aerospace builds and services jet engines for commercial and military aircraft. It is the successor to General Electric, whose energy and health care businesses are now separate companies."
+  },
+  {
+    "name": "Abbott Laboratories",
+    "ticker": "ABT",
+    "sector": "Medical devices",
+    "aliases": [
+      "Abbott Laboratories",
+      "Abbott Labs",
+      "Abbott"
+    ],
+    "weak_aliases": [],
+    "description": "Abbott Laboratories makes medical devices, diagnostic tests, nutrition products and branded generic medicines. Its products include the FreeStyle Libre glucose monitor."
+  },
+  {
+    "name": "Walt Disney",
+    "ticker": "DIS",
+    "sector": "Entertainment",
+    "aliases": [
+      "Walt Disney",
+      "Disney"
+    ],
+    "weak_aliases": [],
+    "description": "The Walt Disney Company produces films and television, and runs theme parks, cruise ships and the Disney+ streaming service. It owns Pixar, Marvel, Lucasfilm and ESPN."
+  },
+  {
+    "name": "Caterpillar",
+    "ticker": "CAT",
+    "sector": "Heavy equipment",
+    "aliases": [
+      "Caterpillar"
+    ],
+    "weak_aliases": [],
+    "description": "Caterpillar makes construction and mining equipment, diesel and natural gas engines, and industrial turbines. Its machines are sold through a network of independent dealers."
+  },
+  {
+    "name": "Goldman Sachs",
+    "ticker": "GS",
+    "sector": "Investment banking",
+    "aliases": [
+      "Goldman Sachs"
+    ],
+    "weak_aliases": [
+      "Goldman"
+    ],
+    "description": "Goldman Sachs is an investment bank based in New York. It advises on mergers, trades securities, and manages assets for institutions and wealthy individuals."
+  },
+  {
+    "name": "Palantir",
+    "ticker": "PLTR",
+    "sector": "Software",
+    "aliases": [
+      "Palantir"
+    ],
+    "weak_aliases": [],
+    "description": "Palantir builds software for integrating and analyzing large amounts of data. Its platforms are used by government agencies and by commercial customers."
+  },
+  {
+    "name": "Qualcomm",
+    "ticker": "QCOM",
+    "sector": "Semiconductors",
+    "aliases": [
+      "Qualcomm"
+    ],
+    "weak_aliases": [],
+    "description": "Qualcomm designs chips for mobile phones, including Snapdragon processors and cellular modems. It also licenses patents on wireless technology."
+  },
+  {
+    "name": "Intuit",
+    "ticker": "INTU",
+    "sector": "Financial software",
+    "aliases": [
+      "Intuit"
+    ],
+    "weak_aliases": [],
+    "description": "Intuit makes financial software for consumers and small businesses. Its products include TurboTax, QuickBooks, Credit Karma and Mailchimp."
+  },
+  {
+    "name": "ServiceNow",
+    "ticker": "NOW",
+    "sector": "Enterprise software",
+    "aliases": [
+      "ServiceNow",
+      "Service Now"
+    ],
+    "weak_aliases": [],
+    "description": "ServiceNow sells a cloud platform that companies use to manage IT service requests and other internal workflows."
+  },
+  {
+    "name": "Verizon",
+    "ticker": "VZ",
+    "sector": "Telecommunications",
+    "aliases": [
+      "Verizon"
+    ],
+    "weak_aliases": [],
+    "description": "Verizon is a telecommunications company that runs one of the largest wireless networks in the United States. It also provides home internet and business network services."
+  },
+  {
+    "name": "AT&T",
+    "ticker": "T",
+    "sector": "Telecommunications",
+    "aliases": [
+      "AT&T"
+    ],
+    "weak_aliases": [],
+    "description": "AT&T provides wireless service, fiber internet and business networking in the United States."
+  },
+  {
+    "name": "Texas Instruments",
+    "ticker": "TXN",
+    "sector": "Semiconductors",
+    "aliases": [
+      "Texas Instruments"
+    ],
+    "weak_aliases": [],
+    "description": "Texas Instruments makes analog chips and embedded processors used in industrial equipment, cars and consumer electronics. It manufactures most of its chips in its own factories."
+  },
+  {
+    "name": "American Express",
+    "ticker": "AXP",
+    "sector": "Payments",
+    "aliases": [
+      "American Express",
+      "Amex"
+    ],
+    "weak_aliases": [],
+    "description": "American Express issues charge and credit cards and runs the payment network they use. It is known for travel rewards and services for business customers."
+  }
+]

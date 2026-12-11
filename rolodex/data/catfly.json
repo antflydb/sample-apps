@@ -1,0 +1,2478 @@
+{
+  "team": [
+    "Maya",
+    "Jonas",
+    "Priya",
+    "Tomas",
+    "Lena",
+    "Dev"
+  ],
+  "contacts": [
+    {
+      "name": "Solveig Halvorsen",
+      "company": "Walmart",
+      "role": "Director of supply chain automation"
+    },
+    {
+      "name": "Oisin Kavanagh",
+      "company": "Costco",
+      "role": "Senior manager, warehouse operations"
+    },
+    {
+      "name": "Kwabena Osei",
+      "company": "Amazon",
+      "role": "Principal program manager, robotics"
+    },
+    {
+      "name": "Priyanka Raghunathan",
+      "company": "Microsoft",
+      "role": "Partner solutions architect"
+    },
+    {
+      "name": "Zoltan Farkas",
+      "company": "Caterpillar",
+      "role": "Head of site safety technology"
+    },
+    {
+      "name": "Thandiwe Mokoena",
+      "company": "Home Depot",
+      "role": "Vice president, store operations"
+    },
+    {
+      "name": "Tariq Benhalloum",
+      "company": "Chevron",
+      "role": "Facilities inspection lead"
+    },
+    {
+      "name": "Ilse Vandermolen",
+      "company": "Linde",
+      "role": "Plant reliability manager"
+    },
+    {
+      "name": "Anneke Visser",
+      "company": "Procter & Gamble",
+      "role": "Procurement category manager"
+    },
+    {
+      "name": "Jarek Wisniewski",
+      "company": "Qualcomm",
+      "role": "Staff engineer, edge AI"
+    },
+    {
+      "name": "Mireille Duchesne",
+      "company": "Walt Disney",
+      "role": "Director of park operations technology"
+    },
+    {
+      "name": "Bao Tranh",
+      "company": "Nvidia",
+      "role": "Developer relations manager"
+    },
+    {
+      "name": "Jarek Novak",
+      "company": "Texas Instruments",
+      "role": "Field applications engineer"
+    },
+    {
+      "name": "Marisol Etxeberria",
+      "company": "Salesforce",
+      "role": "Alliances manager"
+    },
+    {
+      "name": "Callum Abernathy",
+      "company": "JPMorgan Chase",
+      "role": "Vendor risk analyst"
+    },
+    {
+      "name": "Ngozi Adeyemi-Clarke",
+      "company": "Johnson & Johnson",
+      "role": "Quality systems lead"
+    },
+    {
+      "name": "Henrik Lindqvist",
+      "company": "ServiceNow",
+      "role": "Platform partnerships lead"
+    },
+    {
+      "name": "Farah Qureshi",
+      "company": "Verizon",
+      "role": "Private network solutions engineer"
+    },
+    {
+      "name": "Teodoro Mancuso",
+      "company": "GE Aerospace",
+      "role": "Maintenance innovation manager"
+    },
+    {
+      "name": "Yuki Hasegawa",
+      "company": "Thermo Fisher Scientific",
+      "role": "Lab automation product manager"
+    },
+    {
+      "name": "Bronagh Fitzsimmons",
+      "company": "Eli Lilly",
+      "role": "Cleanroom operations manager"
+    },
+    {
+      "name": "Lucinda Abara",
+      "company": "Coca-Cola",
+      "role": "Plant engineering director"
+    },
+    {
+      "name": "Renske de Vries",
+      "company": "PepsiCo",
+      "role": "Food safety manager"
+    },
+    {
+      "name": "Isadora Quintanilla",
+      "company": "Netflix",
+      "role": "Production logistics coordinator"
+    },
+    {
+      "name": "Garrett Thibodeaux",
+      "company": "Exxon Mobil",
+      "role": "Tank farm integrity engineer"
+    },
+    {
+      "name": "Emeka Nwosu",
+      "company": "AbbVie",
+      "role": "Laboratory operations lead"
+    },
+    {
+      "name": "Annalise Brandt",
+      "company": "Merck",
+      "role": "Cold chain compliance manager"
+    },
+    {
+      "name": "Rohan Deshpande",
+      "company": "Tesla",
+      "role": "Factory logistics lead"
+    },
+    {
+      "name": "Wendell Kowalczyk",
+      "company": "Berkshire Hathaway",
+      "role": "Yard safety superintendent, BNSF"
+    },
+    {
+      "name": "Paloma Iturralde",
+      "company": "Abbott Laboratories",
+      "role": "Plant materials manager"
+    },
+    {
+      "name": "Imogen Castellanos",
+      "company": "Brindlewood Veterinary Partners",
+      "role": "Lead veterinarian"
+    },
+    {
+      "name": "Stellan Bergqvist",
+      "company": "Tallowmere Composites",
+      "role": "Account engineer"
+    },
+    {
+      "name": "Rosalind Achterberg",
+      "company": "Ostrander & Pike",
+      "role": "Broker"
+    },
+    {
+      "name": "Desmond Varga",
+      "company": "Kessington Capital",
+      "role": "Partner"
+    },
+    {
+      "name": "Maeve Donnelly",
+      "company": "Fernhollow Cattery",
+      "role": "Owner"
+    },
+    {
+      "name": "Cornelius Baptiste",
+      "company": "Indoor Flight Standards Board",
+      "role": "Certification examiner"
+    }
+  ],
+  "items": [
+    {
+      "company": "Walmart",
+      "type": "deal",
+      "title": "Pilot expansion: 40 harnesses across three distribution centers",
+      "owner": "Maya",
+      "days": 21,
+      "status": "Proposal sent",
+      "contact": "Solveig Halvorsen"
+    },
+    {
+      "company": "Walmart",
+      "type": "task",
+      "title": "Send revised pricing for the 40-unit pilot expansion",
+      "owner": "Maya",
+      "days": 2,
+      "status": "Open",
+      "contact": "Solveig Halvorsen"
+    },
+    {
+      "company": "Walmart",
+      "type": "event",
+      "title": "Quarterly business review",
+      "owner": "Maya",
+      "days": 12,
+      "status": "Scheduled",
+      "contact": "Solveig Halvorsen",
+      "links": [
+        "Bentonville"
+      ]
+    },
+    {
+      "company": "Walmart",
+      "type": "task",
+      "title": "Export indoor flight logs from the Bentonville pilot for their safety team",
+      "owner": "Dev",
+      "days": 5,
+      "status": "Open",
+      "links": [
+        "Nine Lives",
+        "Bentonville"
+      ]
+    },
+    {
+      "company": "Costco",
+      "type": "task",
+      "title": "Answer the warehouse ceiling clearance questions from the site survey",
+      "owner": "Jonas",
+      "days": 3,
+      "status": "Open",
+      "contact": "Oisin Kavanagh",
+      "links": [
+        "Indoor Flight Standards Board"
+      ]
+    },
+    {
+      "company": "Costco",
+      "type": "event",
+      "title": "On-site demo at the Issaquah warehouse",
+      "owner": "Jonas",
+      "days": 9,
+      "status": "Scheduled",
+      "contact": "Oisin Kavanagh",
+      "links": [
+        "Issaquah"
+      ]
+    },
+    {
+      "company": "Costco",
+      "type": "note",
+      "title": "Wants inventory scans at night only, when aisles are empty",
+      "owner": "Jonas",
+      "days": -6,
+      "status": "Noted",
+      "contact": "Oisin Kavanagh"
+    },
+    {
+      "company": "Amazon",
+      "type": "deal",
+      "title": "Fleet API integration for fulfillment center routing",
+      "owner": "Priya",
+      "days": 45,
+      "status": "Technical evaluation",
+      "contact": "Kwabena Osei"
+    },
+    {
+      "company": "Amazon",
+      "type": "task",
+      "title": "Share the flight controller latency benchmarks",
+      "owner": "Dev",
+      "days": 4,
+      "status": "Open",
+      "contact": "Kwabena Osei"
+    },
+    {
+      "company": "Amazon",
+      "type": "event",
+      "title": "Architecture review with the robotics team",
+      "owner": "Priya",
+      "days": 7,
+      "status": "Scheduled",
+      "contact": "Kwabena Osei"
+    },
+    {
+      "company": "Amazon",
+      "type": "task",
+      "title": "Confirm the AWS region for telemetry storage",
+      "owner": "Lena",
+      "days": 6,
+      "status": "Open"
+    },
+    {
+      "company": "Microsoft",
+      "type": "task",
+      "title": "Finish the Entra ID single sign-on integration",
+      "owner": "Dev",
+      "days": 10,
+      "status": "In progress",
+      "contact": "Priyanka Raghunathan"
+    },
+    {
+      "company": "Microsoft",
+      "type": "event",
+      "title": "Co-sell planning call",
+      "owner": "Priya",
+      "days": 3,
+      "status": "Scheduled",
+      "contact": "Priyanka Raghunathan"
+    },
+    {
+      "company": "Microsoft",
+      "type": "task",
+      "title": "Submit the marketplace listing for review",
+      "owner": "Lena",
+      "days": 14,
+      "status": "Open"
+    },
+    {
+      "company": "Caterpillar",
+      "type": "deal",
+      "title": "Site inspection harnesses for two mining customers",
+      "owner": "Jonas",
+      "days": 60,
+      "status": "Discovery",
+      "contact": "Zoltan Farkas"
+    },
+    {
+      "company": "Caterpillar",
+      "type": "task",
+      "title": "Write up the dust and vibration test results",
+      "owner": "Tomas",
+      "days": 8,
+      "status": "Open",
+      "contact": "Zoltan Farkas"
+    },
+    {
+      "company": "Caterpillar",
+      "type": "event",
+      "title": "Dealer conference booth planning",
+      "owner": "Jonas",
+      "days": 30,
+      "status": "Scheduled",
+      "contact": "Jarek Novak",
+      "links": [
+        "Chicago"
+      ]
+    },
+    {
+      "company": "Home Depot",
+      "type": "task",
+      "title": "Draft the statement of work for the store inventory pilot",
+      "owner": "Maya",
+      "days": 5,
+      "status": "Open",
+      "contact": "Thandiwe Mokoena"
+    },
+    {
+      "company": "Home Depot",
+      "type": "event",
+      "title": "Pilot kickoff at two Atlanta stores",
+      "owner": "Maya",
+      "days": 18,
+      "status": "Scheduled",
+      "contact": "Thandiwe Mokoena",
+      "links": [
+        "Atlanta"
+      ]
+    },
+    {
+      "company": "Home Depot",
+      "type": "note",
+      "title": "Asked for quieter rotors before customers are in the store",
+      "owner": "Tomas",
+      "days": -3,
+      "status": "Noted",
+      "contact": "Thandiwe Mokoena",
+      "links": [
+        "Lynx 4"
+      ]
+    },
+    {
+      "company": "Chevron",
+      "type": "task",
+      "title": "Complete the hazardous area certification paperwork",
+      "owner": "Tomas",
+      "days": 20,
+      "status": "In progress",
+      "contact": "Tariq Benhalloum"
+    },
+    {
+      "company": "Chevron",
+      "type": "event",
+      "title": "Refinery inspection trial, phase two",
+      "owner": "Jonas",
+      "days": 25,
+      "status": "Scheduled",
+      "contact": "Tariq Benhalloum",
+      "links": [
+        "Gulf Coast"
+      ]
+    },
+    {
+      "company": "Chevron",
+      "type": "task",
+      "title": "Send the insurance certificate for on-site work",
+      "owner": "Lena",
+      "days": 2,
+      "status": "Open",
+      "links": [
+        "Ostrander & Pike"
+      ]
+    },
+    {
+      "company": "Linde",
+      "type": "task",
+      "title": "Follow up on the purchase order for six harnesses",
+      "owner": "Maya",
+      "days": 1,
+      "status": "Open",
+      "contact": "Ilse Vandermolen"
+    },
+    {
+      "company": "Linde",
+      "type": "event",
+      "title": "Plant walkthrough in Houston",
+      "owner": "Jonas",
+      "days": 15,
+      "status": "Scheduled",
+      "contact": "Ilse Vandermolen",
+      "links": [
+        "Houston"
+      ]
+    },
+    {
+      "company": "Linde",
+      "type": "note",
+      "title": "Needs oxygen-safe motor housings for the fill plant",
+      "owner": "Tomas",
+      "days": -10,
+      "status": "Noted",
+      "contact": "Ilse Vandermolen"
+    },
+    {
+      "company": "Procter & Gamble",
+      "type": "task",
+      "title": "Return the supplier onboarding forms",
+      "owner": "Lena",
+      "days": 4,
+      "status": "Open",
+      "contact": "Anneke Visser"
+    },
+    {
+      "company": "Procter & Gamble",
+      "type": "deal",
+      "title": "Packaging line inspection, one-year subscription",
+      "owner": "Maya",
+      "days": 35,
+      "status": "Negotiation",
+      "contact": "Anneke Visser"
+    },
+    {
+      "company": "Procter & Gamble",
+      "type": "event",
+      "title": "Procurement review call",
+      "owner": "Maya",
+      "days": 6,
+      "status": "Scheduled",
+      "contact": "Anneke Visser"
+    },
+    {
+      "company": "Qualcomm",
+      "type": "task",
+      "title": "Port the navigation model to the new Snapdragon flight board",
+      "owner": "Dev",
+      "days": 28,
+      "status": "In progress",
+      "contact": "Jarek Wisniewski"
+    },
+    {
+      "company": "Qualcomm",
+      "type": "event",
+      "title": "Joint engineering sync",
+      "owner": "Dev",
+      "days": 2,
+      "status": "Scheduled",
+      "contact": "Jarek Wisniewski",
+      "links": [
+        "San Diego"
+      ]
+    },
+    {
+      "company": "Qualcomm",
+      "type": "note",
+      "title": "Offered early access to the next modem for low-latency video",
+      "owner": "Priya",
+      "days": -4,
+      "status": "Noted",
+      "contact": "Jarek Wisniewski"
+    },
+    {
+      "company": "Walt Disney",
+      "type": "deal",
+      "title": "Evening show rigging inspections at two parks",
+      "owner": "Jonas",
+      "days": 50,
+      "status": "Discovery",
+      "contact": "Mireille Duchesne"
+    },
+    {
+      "company": "Walt Disney",
+      "type": "task",
+      "title": "Prepare the noise measurements they asked for",
+      "owner": "Tomas",
+      "days": 9,
+      "status": "Open",
+      "contact": "Mireille Duchesne"
+    },
+    {
+      "company": "Walt Disney",
+      "type": "event",
+      "title": "Safety committee presentation",
+      "owner": "Jonas",
+      "days": 22,
+      "status": "Scheduled",
+      "contact": "Mireille Duchesne"
+    },
+    {
+      "company": "Nvidia",
+      "type": "task",
+      "title": "Apply to the startup program for discounted GPUs",
+      "owner": "Lena",
+      "days": 7,
+      "status": "Open",
+      "contact": "Bao Tranh"
+    },
+    {
+      "company": "Nvidia",
+      "type": "event",
+      "title": "Jetson office hours with developer relations",
+      "owner": "Dev",
+      "days": 5,
+      "status": "Scheduled",
+      "contact": "Bao Tranh"
+    },
+    {
+      "company": "Nvidia",
+      "type": "task",
+      "title": "Benchmark the obstacle avoidance model on the new Jetson module",
+      "owner": "Dev",
+      "days": 12,
+      "status": "Open",
+      "links": [
+        "WhiskerSense"
+      ]
+    },
+    {
+      "company": "Texas Instruments",
+      "type": "task",
+      "title": "Review the reference design for the motor driver board",
+      "owner": "Tomas",
+      "days": 11,
+      "status": "Open",
+      "contact": "Jarek Novak"
+    },
+    {
+      "company": "Texas Instruments",
+      "type": "note",
+      "title": "Lead time on the battery monitor chip is now fourteen weeks",
+      "owner": "Tomas",
+      "days": -2,
+      "status": "Noted",
+      "contact": "Jarek Novak"
+    },
+    {
+      "company": "Salesforce",
+      "type": "task",
+      "title": "Finish the AppExchange connector for fleet work orders",
+      "owner": "Dev",
+      "days": 16,
+      "status": "In progress",
+      "contact": "Marisol Etxeberria",
+      "links": [
+        "Fleet Console"
+      ]
+    },
+    {
+      "company": "Salesforce",
+      "type": "event",
+      "title": "Partner onboarding session",
+      "owner": "Priya",
+      "days": 8,
+      "status": "Scheduled",
+      "contact": "Marisol Etxeberria"
+    },
+    {
+      "company": "Salesforce",
+      "type": "task",
+      "title": "Renew our own CRM licenses before the term ends",
+      "owner": "Lena",
+      "days": 19,
+      "status": "Open"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "type": "task",
+      "title": "Complete the vendor security questionnaire",
+      "owner": "Lena",
+      "days": 6,
+      "status": "In progress",
+      "contact": "Callum Abernathy"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "type": "event",
+      "title": "Data center inspection pilot review",
+      "owner": "Priya",
+      "days": 13,
+      "status": "Scheduled",
+      "contact": "Callum Abernathy",
+      "links": [
+        "New York"
+      ]
+    },
+    {
+      "company": "JPMorgan Chase",
+      "type": "task",
+      "title": "Provide the latest SOC 2 report",
+      "owner": "Lena",
+      "days": 3,
+      "status": "Open",
+      "contact": "Callum Abernathy"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "type": "task",
+      "title": "Document cleaning procedures for use in sterile areas",
+      "owner": "Tomas",
+      "days": 17,
+      "status": "Open",
+      "contact": "Ngozi Adeyemi-Clarke"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "type": "event",
+      "title": "Quality audit of our assembly line",
+      "owner": "Tomas",
+      "days": 27,
+      "status": "Scheduled",
+      "contact": "Ngozi Adeyemi-Clarke"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "type": "deal",
+      "title": "Warehouse cycle counting at one distribution site",
+      "owner": "Maya",
+      "days": 40,
+      "status": "Discovery",
+      "contact": "Ngozi Adeyemi-Clarke"
+    },
+    {
+      "company": "ServiceNow",
+      "type": "task",
+      "title": "Build the incident sync so harness faults open tickets",
+      "owner": "Dev",
+      "days": 24,
+      "status": "In progress",
+      "contact": "Henrik Lindqvist",
+      "links": [
+        "Fleet Console"
+      ]
+    },
+    {
+      "company": "ServiceNow",
+      "type": "event",
+      "title": "Integration demo for their partner team",
+      "owner": "Priya",
+      "days": 10,
+      "status": "Scheduled",
+      "contact": "Henrik Lindqvist"
+    },
+    {
+      "company": "Verizon",
+      "type": "task",
+      "title": "Test the private 5G link at the Dallas site",
+      "owner": "Dev",
+      "days": 9,
+      "status": "Open",
+      "contact": "Farah Qureshi",
+      "links": [
+        "Dallas"
+      ]
+    },
+    {
+      "company": "Verizon",
+      "type": "event",
+      "title": "Network design workshop",
+      "owner": "Priya",
+      "days": 14,
+      "status": "Scheduled",
+      "contact": "Farah Qureshi"
+    },
+    {
+      "company": "Verizon",
+      "type": "note",
+      "title": "Coverage drops near the loading docks; they will add a small cell",
+      "owner": "Dev",
+      "days": -5,
+      "status": "Noted",
+      "contact": "Farah Qureshi"
+    },
+    {
+      "company": "GE Aerospace",
+      "type": "deal",
+      "title": "Engine shop inspection harnesses, paid proof of concept",
+      "owner": "Jonas",
+      "days": 55,
+      "status": "Proposal sent",
+      "contact": "Teodoro Mancuso"
+    },
+    {
+      "company": "GE Aerospace",
+      "type": "task",
+      "title": "Send the borescope camera mount specifications",
+      "owner": "Tomas",
+      "days": 6,
+      "status": "Open",
+      "contact": "Teodoro Mancuso"
+    },
+    {
+      "company": "GE Aerospace",
+      "type": "event",
+      "title": "Proof of concept readout",
+      "owner": "Jonas",
+      "days": 33,
+      "status": "Scheduled",
+      "contact": "Teodoro Mancuso"
+    },
+    {
+      "company": "Thermo Fisher Scientific",
+      "type": "task",
+      "title": "Quote ten harnesses for sample transport between labs",
+      "owner": "Maya",
+      "days": 4,
+      "status": "Open",
+      "contact": "Yuki Hasegawa"
+    },
+    {
+      "company": "Thermo Fisher Scientific",
+      "type": "event",
+      "title": "Product roadmap exchange",
+      "owner": "Priya",
+      "days": 20,
+      "status": "Scheduled",
+      "contact": "Yuki Hasegawa"
+    },
+    {
+      "company": "Apple",
+      "type": "task",
+      "title": "Submit the iPad fleet console build for App Store review",
+      "owner": "Dev",
+      "days": 5,
+      "status": "Open",
+      "links": [
+        "Fleet Console"
+      ]
+    },
+    {
+      "company": "Apple",
+      "type": "task",
+      "title": "Renew the developer enterprise program membership",
+      "owner": "Lena",
+      "days": 23,
+      "status": "Open"
+    },
+    {
+      "company": "Apple",
+      "type": "note",
+      "title": "Console crashes on the oldest supported iPad; fix is in the next build",
+      "owner": "Dev",
+      "days": -1,
+      "status": "Noted",
+      "links": [
+        "Fleet Console"
+      ]
+    },
+    {
+      "company": "Alphabet",
+      "type": "task",
+      "title": "Move the telemetry dashboards to the new Google Cloud project",
+      "owner": "Dev",
+      "days": 11,
+      "status": "In progress"
+    },
+    {
+      "company": "Alphabet",
+      "type": "event",
+      "title": "Google Cloud credits review",
+      "owner": "Lena",
+      "days": 16,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Alphabet",
+      "type": "note",
+      "title": "Waymo's safety case template is a good model for our own",
+      "owner": "Tomas",
+      "days": -8,
+      "status": "Noted",
+      "links": [
+        "Nine Lives"
+      ]
+    },
+    {
+      "company": "Meta Platforms",
+      "type": "task",
+      "title": "Evaluate the open source segmentation model for landing zones",
+      "owner": "Dev",
+      "days": 13,
+      "status": "Open"
+    },
+    {
+      "company": "Meta Platforms",
+      "type": "task",
+      "title": "Pause the recruiting ads on Instagram until the new roles open",
+      "owner": "Lena",
+      "days": 2,
+      "status": "Open"
+    },
+    {
+      "company": "Berkshire Hathaway",
+      "type": "deal",
+      "title": "Rail yard inspection trial with BNSF",
+      "owner": "Jonas",
+      "days": 70,
+      "status": "Discovery",
+      "contact": "Wendell Kowalczyk",
+      "links": [
+        "Project Tailwind"
+      ]
+    },
+    {
+      "company": "Berkshire Hathaway",
+      "type": "task",
+      "title": "Request the rail yard safety training schedule",
+      "owner": "Jonas",
+      "days": 9,
+      "status": "Open",
+      "contact": "Wendell Kowalczyk"
+    },
+    {
+      "company": "Broadcom",
+      "type": "task",
+      "title": "Confirm supply of the Wi-Fi chip for the next production run",
+      "owner": "Tomas",
+      "days": 7,
+      "status": "Open"
+    },
+    {
+      "company": "Broadcom",
+      "type": "note",
+      "title": "VMware license renewal for the test lab moved to annual billing",
+      "owner": "Lena",
+      "days": -12,
+      "status": "Noted"
+    },
+    {
+      "company": "Tesla",
+      "type": "task",
+      "title": "Compare their battery cell datasheet against our current supplier",
+      "owner": "Tomas",
+      "days": 15,
+      "status": "Open"
+    },
+    {
+      "company": "Tesla",
+      "type": "event",
+      "title": "Factory logistics team intro call",
+      "owner": "Jonas",
+      "days": 8,
+      "status": "Scheduled",
+      "contact": "Rohan Deshpande"
+    },
+    {
+      "company": "Eli Lilly",
+      "type": "deal",
+      "title": "Cleanroom inventory checks at the Indianapolis campus",
+      "owner": "Maya",
+      "days": 48,
+      "status": "Discovery",
+      "contact": "Bronagh Fitzsimmons",
+      "links": [
+        "Indianapolis"
+      ]
+    },
+    {
+      "company": "Eli Lilly",
+      "type": "task",
+      "title": "Follow up on the purchase order for the evaluation units",
+      "owner": "Maya",
+      "days": 3,
+      "status": "Open"
+    },
+    {
+      "company": "Eli Lilly",
+      "type": "event",
+      "title": "Validation requirements workshop",
+      "owner": "Tomas",
+      "days": 19,
+      "status": "Scheduled",
+      "contact": "Bronagh Fitzsimmons",
+      "links": [
+        "Indianapolis"
+      ]
+    },
+    {
+      "company": "Visa",
+      "type": "task",
+      "title": "Add corporate card payments to the self-serve checkout",
+      "owner": "Dev",
+      "days": 21,
+      "status": "Open"
+    },
+    {
+      "company": "Visa",
+      "type": "note",
+      "title": "Their innovation lab wants a demo for a visitor tour",
+      "owner": "Priya",
+      "days": -7,
+      "status": "Noted"
+    },
+    {
+      "company": "Exxon Mobil",
+      "type": "deal",
+      "title": "Tank farm inspection harnesses, Gulf Coast sites",
+      "owner": "Jonas",
+      "days": 65,
+      "status": "Discovery",
+      "contact": "Garrett Thibodeaux",
+      "links": [
+        "Caracal HD",
+        "Gulf Coast"
+      ]
+    },
+    {
+      "company": "Exxon Mobil",
+      "type": "task",
+      "title": "Register on their supplier portal",
+      "owner": "Lena",
+      "days": 5,
+      "status": "Open"
+    },
+    {
+      "company": "Exxon Mobil",
+      "type": "event",
+      "title": "Contractor safety orientation",
+      "owner": "Tomas",
+      "days": 26,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Mastercard",
+      "type": "task",
+      "title": "Reconcile the annual subscription invoices",
+      "owner": "Lena",
+      "days": 4,
+      "status": "Open"
+    },
+    {
+      "company": "Mastercard",
+      "type": "event",
+      "title": "Data center facilities team demo",
+      "owner": "Priya",
+      "days": 17,
+      "status": "Scheduled"
+    },
+    {
+      "company": "UnitedHealth Group",
+      "type": "task",
+      "title": "Compare the employee health plan renewal quotes",
+      "owner": "Lena",
+      "days": 12,
+      "status": "Open"
+    },
+    {
+      "company": "UnitedHealth Group",
+      "type": "event",
+      "title": "Benefits enrollment briefing for the team",
+      "owner": "Lena",
+      "days": 18,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Oracle",
+      "type": "task",
+      "title": "Migrate the billing database off the legacy Oracle instance",
+      "owner": "Dev",
+      "days": 30,
+      "status": "In progress"
+    },
+    {
+      "company": "Oracle",
+      "type": "event",
+      "title": "NetSuite implementation check-in",
+      "owner": "Lena",
+      "days": 6,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Netflix",
+      "type": "note",
+      "title": "Production team asked about harness rental for a nature series",
+      "owner": "Priya",
+      "days": -9,
+      "status": "Noted",
+      "contact": "Isadora Quintanilla"
+    },
+    {
+      "company": "Netflix",
+      "type": "task",
+      "title": "Send the rental terms and insurance requirements",
+      "owner": "Maya",
+      "days": 7,
+      "status": "Open",
+      "contact": "Isadora Quintanilla",
+      "links": [
+        "Ostrander & Pike",
+        "Los Angeles"
+      ]
+    },
+    {
+      "company": "AbbVie",
+      "type": "deal",
+      "title": "Laboratory sample transport pilot",
+      "owner": "Maya",
+      "days": 52,
+      "status": "Discovery",
+      "contact": "Emeka Nwosu"
+    },
+    {
+      "company": "AbbVie",
+      "type": "task",
+      "title": "Send the contract redlines back to their legal team",
+      "owner": "Lena",
+      "days": 2,
+      "status": "Open"
+    },
+    {
+      "company": "AbbVie",
+      "type": "event",
+      "title": "Facility tour in North Chicago",
+      "owner": "Jonas",
+      "days": 29,
+      "status": "Scheduled",
+      "contact": "Emeka Nwosu",
+      "links": [
+        "North Chicago"
+      ]
+    },
+    {
+      "company": "Bank of America",
+      "type": "task",
+      "title": "Update the wire instructions on the credit line",
+      "owner": "Lena",
+      "days": 3,
+      "status": "Open"
+    },
+    {
+      "company": "Bank of America",
+      "type": "event",
+      "title": "Annual banking relationship review",
+      "owner": "Lena",
+      "days": 24,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Coca-Cola",
+      "type": "deal",
+      "title": "Bottling plant inventory audits, two sites",
+      "owner": "Jonas",
+      "days": 44,
+      "status": "Proposal sent",
+      "contact": "Lucinda Abara",
+      "links": [
+        "Vantry Robotics"
+      ]
+    },
+    {
+      "company": "Coca-Cola",
+      "type": "task",
+      "title": "Revise the proposal to cover the Atlanta syrup plant",
+      "owner": "Jonas",
+      "days": 6,
+      "status": "Open",
+      "contact": "Lucinda Abara",
+      "links": [
+        "Atlanta"
+      ]
+    },
+    {
+      "company": "Merck",
+      "type": "task",
+      "title": "Send the calibration records for the temperature sensors",
+      "owner": "Tomas",
+      "days": 8,
+      "status": "Open"
+    },
+    {
+      "company": "Merck",
+      "type": "event",
+      "title": "Vaccine warehouse pilot review",
+      "owner": "Maya",
+      "days": 15,
+      "status": "Scheduled",
+      "contact": "Annalise Brandt",
+      "links": [
+        "Philadelphia"
+      ]
+    },
+    {
+      "company": "Cisco",
+      "type": "task",
+      "title": "Replace the office access points before the lease inspection",
+      "owner": "Dev",
+      "days": 10,
+      "status": "Open"
+    },
+    {
+      "company": "Cisco",
+      "type": "event",
+      "title": "Webex integration scoping call",
+      "owner": "Priya",
+      "days": 5,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Wells Fargo",
+      "type": "task",
+      "title": "Sign the equipment financing agreement",
+      "owner": "Lena",
+      "days": 9,
+      "status": "Open"
+    },
+    {
+      "company": "Wells Fargo",
+      "type": "note",
+      "title": "Financing covers up to two hundred harnesses per year, and docks, but not cats",
+      "owner": "Lena",
+      "days": -14,
+      "status": "Noted",
+      "links": [
+        "Roost Dock"
+      ]
+    },
+    {
+      "company": "PepsiCo",
+      "type": "deal",
+      "title": "Snack plant line inspection, one-site pilot",
+      "owner": "Jonas",
+      "days": 38,
+      "status": "Technical evaluation"
+    },
+    {
+      "company": "PepsiCo",
+      "type": "task",
+      "title": "Schedule the food safety review of harness materials",
+      "owner": "Tomas",
+      "days": 11,
+      "status": "Open",
+      "contact": "Renske de Vries",
+      "links": [
+        "Pellham Webbing"
+      ]
+    },
+    {
+      "company": "AMD",
+      "type": "task",
+      "title": "Test the navigation stack on the embedded Ryzen board",
+      "owner": "Dev",
+      "days": 20,
+      "status": "Open"
+    },
+    {
+      "company": "AMD",
+      "type": "note",
+      "title": "Sample boards arrive next month",
+      "owner": "Dev",
+      "days": -2,
+      "status": "Noted"
+    },
+    {
+      "company": "McDonald's",
+      "type": "note",
+      "title": "Franchise group asked about drive-through roof inspections; not a fit yet",
+      "owner": "Priya",
+      "days": -11,
+      "status": "Noted"
+    },
+    {
+      "company": "McDonald's",
+      "type": "task",
+      "title": "Reply with the outdoor wind limits",
+      "owner": "Priya",
+      "days": 4,
+      "status": "Open"
+    },
+    {
+      "company": "Adobe",
+      "type": "task",
+      "title": "Renew the design team licenses",
+      "owner": "Lena",
+      "days": 13,
+      "status": "Open"
+    },
+    {
+      "company": "Adobe",
+      "type": "task",
+      "title": "Sign the customer contract through Acrobat Sign and archive it",
+      "owner": "Maya",
+      "days": 1,
+      "status": "Open"
+    },
+    {
+      "company": "IBM",
+      "type": "task",
+      "title": "Run the harness scheduler on Red Hat OpenShift for the proof of concept",
+      "owner": "Dev",
+      "days": 22,
+      "status": "Open"
+    },
+    {
+      "company": "IBM",
+      "type": "event",
+      "title": "Consulting partner introduction",
+      "owner": "Priya",
+      "days": 12,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Abbott Laboratories",
+      "type": "deal",
+      "title": "Diagnostics plant inventory counting",
+      "owner": "Maya",
+      "days": 58,
+      "status": "Discovery"
+    },
+    {
+      "company": "Abbott Laboratories",
+      "type": "task",
+      "title": "Send the materials list for cleanroom approval",
+      "owner": "Tomas",
+      "days": 10,
+      "status": "Open",
+      "contact": "Paloma Iturralde"
+    },
+    {
+      "company": "Goldman Sachs",
+      "type": "event",
+      "title": "Growth financing discussion",
+      "owner": "Maya",
+      "days": 28,
+      "status": "Scheduled",
+      "links": [
+        "New York"
+      ]
+    },
+    {
+      "company": "Goldman Sachs",
+      "type": "task",
+      "title": "Prepare the revenue model they asked for",
+      "owner": "Lena",
+      "days": 14,
+      "status": "Open"
+    },
+    {
+      "company": "Palantir",
+      "type": "task",
+      "title": "Export fleet telemetry to their Foundry workspace for the joint customer",
+      "owner": "Dev",
+      "days": 9,
+      "status": "Open"
+    },
+    {
+      "company": "Palantir",
+      "type": "event",
+      "title": "Joint customer workshop",
+      "owner": "Priya",
+      "days": 16,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Intuit",
+      "type": "task",
+      "title": "Close the books in QuickBooks for the quarter",
+      "owner": "Lena",
+      "days": 5,
+      "status": "Open"
+    },
+    {
+      "company": "Intuit",
+      "type": "task",
+      "title": "File the contractor tax forms",
+      "owner": "Lena",
+      "days": 31,
+      "status": "Open"
+    },
+    {
+      "company": "AT&T",
+      "type": "task",
+      "title": "Activate the LTE backup modems for field trials",
+      "owner": "Dev",
+      "days": 3,
+      "status": "Open",
+      "links": [
+        "Dallas"
+      ]
+    },
+    {
+      "company": "AT&T",
+      "type": "note",
+      "title": "Business account moved to the pooled data plan",
+      "owner": "Lena",
+      "days": -15,
+      "status": "Noted"
+    },
+    {
+      "company": "American Express",
+      "type": "task",
+      "title": "Raise the corporate card limit before the trade show",
+      "owner": "Lena",
+      "days": 6,
+      "status": "Open",
+      "links": [
+        "AeroFelis Summit"
+      ]
+    },
+    {
+      "company": "American Express",
+      "type": "event",
+      "title": "Travel program review",
+      "owner": "Lena",
+      "days": 21,
+      "status": "Scheduled"
+    },
+    {
+      "company": "Walmart",
+      "type": "task",
+      "title": "Put Bartleby and Figaro on the Bentonville night roster",
+      "owner": "Jonas",
+      "days": 3,
+      "status": "Open",
+      "contact": "Solveig Halvorsen",
+      "links": [
+        "Bartleby",
+        "Figaro",
+        "Bentonville"
+      ]
+    },
+    {
+      "company": "Costco",
+      "type": "note",
+      "title": "Asked that no cat be scheduled over the fresh seafood section",
+      "owner": "Jonas",
+      "days": -4,
+      "status": "Noted",
+      "contact": "Oisin Kavanagh"
+    },
+    {
+      "company": "Amazon",
+      "type": "task",
+      "title": "Add each cat's remaining rest hours to the fleet API response",
+      "owner": "Dev",
+      "days": 8,
+      "status": "Open",
+      "contact": "Kwabena Osei",
+      "links": [
+        "Project Windowsill"
+      ]
+    },
+    {
+      "company": "Home Depot",
+      "type": "note",
+      "title": "Clementine left her route twice for the birds in the garden center; reroute around it",
+      "owner": "Tomas",
+      "days": -2,
+      "status": "Noted",
+      "contact": "Thandiwe Mokoena",
+      "links": [
+        "Clementine"
+      ]
+    },
+    {
+      "company": "Chevron",
+      "type": "task",
+      "title": "Fit Marzipan for the flame-resistant Caracal HD before phase two",
+      "owner": "Tomas",
+      "days": 14,
+      "status": "Open",
+      "contact": "Tariq Benhalloum",
+      "links": [
+        "Marzipan",
+        "Caracal HD"
+      ]
+    },
+    {
+      "company": "Procter & Gamble",
+      "type": "note",
+      "title": "Procurement asked whether litter is billed as a consumable",
+      "owner": "Maya",
+      "days": -5,
+      "status": "Noted",
+      "contact": "Anneke Visser"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "type": "task",
+      "title": "Confirm Ptolemy's sterile-area clearance with Brindlewood",
+      "owner": "Tomas",
+      "days": 6,
+      "status": "Open",
+      "contact": "Ngozi Adeyemi-Clarke",
+      "links": [
+        "Ptolemy",
+        "Brindlewood Veterinary Partners"
+      ]
+    },
+    {
+      "company": "Eli Lilly",
+      "type": "task",
+      "title": "Send the shedding test results for Mochi and Ptolemy to the cleanroom team",
+      "owner": "Tomas",
+      "days": 4,
+      "status": "Open",
+      "contact": "Bronagh Fitzsimmons",
+      "links": [
+        "Mochi",
+        "Ptolemy"
+      ]
+    },
+    {
+      "company": "Eli Lilly",
+      "type": "task",
+      "title": "Recalibrate WhiskerSense for the reflective cleanroom walls",
+      "owner": "Dev",
+      "days": 12,
+      "status": "Open",
+      "links": [
+        "WhiskerSense"
+      ]
+    },
+    {
+      "company": "PepsiCo",
+      "type": "task",
+      "title": "Provide an allergen statement covering cat dander on the snack line",
+      "owner": "Tomas",
+      "days": 9,
+      "status": "Open",
+      "contact": "Renske de Vries"
+    },
+    {
+      "company": "Netflix",
+      "type": "note",
+      "title": "Producers want a cat with on-camera experience; Clementine has none",
+      "owner": "Priya",
+      "days": -3,
+      "status": "Noted",
+      "contact": "Isadora Quintanilla",
+      "links": [
+        "Clementine"
+      ]
+    },
+    {
+      "company": "GE Aerospace",
+      "type": "task",
+      "title": "Size the borescope mount for a cat under four kilograms",
+      "owner": "Tomas",
+      "days": 10,
+      "status": "Open",
+      "contact": "Teodoro Mancuso",
+      "links": [
+        "Clementine",
+        "Lynx 4"
+      ]
+    },
+    {
+      "company": "Merck",
+      "type": "task",
+      "title": "Log Bartleby's cold storage exposure hours for the pilot review",
+      "owner": "Tomas",
+      "days": 7,
+      "status": "Open",
+      "contact": "Annalise Brandt",
+      "links": [
+        "Bartleby"
+      ]
+    },
+    {
+      "company": "Merck",
+      "type": "task",
+      "title": "Fix the Roost Dock heater that shuts off below five degrees",
+      "owner": "Dev",
+      "days": 5,
+      "status": "In progress",
+      "links": [
+        "Roost Dock"
+      ]
+    },
+    {
+      "company": "Exxon Mobil",
+      "type": "task",
+      "title": "Submit Marzipan's outdoor wind certificate to contractor safety",
+      "owner": "Tomas",
+      "days": 13,
+      "status": "Open",
+      "contact": "Garrett Thibodeaux",
+      "links": [
+        "Marzipan",
+        "Project Tailwind"
+      ]
+    },
+    {
+      "company": "UnitedHealth Group",
+      "type": "task",
+      "title": "Ask whether the group plan can add veterinary coverage for the cats",
+      "owner": "Lena",
+      "days": 8,
+      "status": "Open"
+    },
+    {
+      "company": "Verizon",
+      "type": "note",
+      "title": "Collar trackers drop off the private network during handover between cells",
+      "owner": "Dev",
+      "days": -1,
+      "status": "Noted",
+      "contact": "Farah Qureshi"
+    },
+    {
+      "company": "Thermo Fisher Scientific",
+      "type": "task",
+      "title": "Check the sample carrier weight against Mochi's payload limit",
+      "owner": "Tomas",
+      "days": 6,
+      "status": "Open",
+      "contact": "Yuki Hasegawa",
+      "links": [
+        "Mochi"
+      ]
+    },
+    {
+      "company": "Walt Disney",
+      "type": "note",
+      "title": "Park operations want cats kept out of guest sightlines during shows",
+      "owner": "Jonas",
+      "days": -6,
+      "status": "Noted",
+      "contact": "Mireille Duchesne"
+    },
+    {
+      "company": "Tesla",
+      "type": "note",
+      "title": "The stamping line is too loud for a cat without ear protection",
+      "owner": "Jonas",
+      "days": -1,
+      "status": "Noted",
+      "contact": "Rohan Deshpande"
+    },
+    {
+      "company": "Berkshire Hathaway",
+      "type": "task",
+      "title": "Staff the rail yard trial with Marzipan only; no other cat has the outdoor rating",
+      "owner": "Jonas",
+      "days": 20,
+      "status": "Open",
+      "contact": "Wendell Kowalczyk",
+      "links": [
+        "Marzipan"
+      ]
+    },
+    {
+      "company": "Intuit",
+      "type": "task",
+      "title": "Book cat food as cost of goods sold, not office supplies",
+      "owner": "Lena",
+      "days": 5,
+      "status": "Open"
+    },
+    {
+      "company": "Abbott Laboratories",
+      "type": "note",
+      "title": "Their cleanroom gowning procedure has no step for a cat; draft one with them",
+      "owner": "Tomas",
+      "days": -2,
+      "status": "Noted",
+      "contact": "Paloma Iturralde",
+      "links": [
+        "Ptolemy"
+      ]
+    },
+    {
+      "company": "Coca-Cola",
+      "type": "note",
+      "title": "Lost the second bottling site to Vantry on price",
+      "owner": "Jonas",
+      "days": -8,
+      "status": "Noted",
+      "contact": "Lucinda Abara",
+      "links": [
+        "Vantry Robotics"
+      ]
+    },
+    {
+      "company": "Home Depot",
+      "type": "task",
+      "title": "Book climate-controlled transport for the Atlanta kickoff",
+      "owner": "Lena",
+      "days": 11,
+      "status": "Open",
+      "links": [
+        "Quenby Freight",
+        "Clementine",
+        "Atlanta"
+      ]
+    },
+    {
+      "company": "Verizon",
+      "type": "event",
+      "title": "Shared booth at Loading Dock Expo",
+      "owner": "Priya",
+      "days": 42,
+      "status": "Scheduled",
+      "contact": "Farah Qureshi",
+      "links": [
+        "Loading Dock Expo",
+        "Chicago"
+      ]
+    },
+    {
+      "company": "Home Depot",
+      "type": "task",
+      "title": "Ship Lynx 4 firmware 4.2 with the quieter rotor profile",
+      "owner": "Dev",
+      "days": 15,
+      "status": "In progress",
+      "links": [
+        "Lynx 4"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Quarterly flight physicals for all eight cats",
+      "owner": "Tomas",
+      "days": 10,
+      "status": "Scheduled",
+      "contact": "Imogen Castellanos",
+      "links": [
+        "Brindlewood Veterinary Partners",
+        "Hangar Nine",
+        "Phoenix"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Book Pistachio's follow-up physical; grounded until cleared",
+      "owner": "Tomas",
+      "days": 2,
+      "status": "Open",
+      "contact": "Imogen Castellanos",
+      "links": [
+        "Brindlewood Veterinary Partners",
+        "Pistachio"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Approve the lighter frame sample for the Caracal HD",
+      "owner": "Tomas",
+      "days": 7,
+      "status": "Open",
+      "contact": "Stellan Bergqvist",
+      "links": [
+        "Tallowmere Composites",
+        "Caracal HD"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Resin lead time is now nine weeks",
+      "owner": "Tomas",
+      "days": -3,
+      "status": "Noted",
+      "contact": "Stellan Bergqvist",
+      "links": [
+        "Tallowmere Composites"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Reorder chest straps in the small size",
+      "owner": "Tomas",
+      "days": 4,
+      "status": "Open",
+      "links": [
+        "Pellham Webbing",
+        "Lynx 4"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "The new weave passed the claw abrasion test",
+      "owner": "Tomas",
+      "days": -7,
+      "status": "Noted",
+      "links": [
+        "Pellham Webbing"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Renew liability coverage and add the outdoor operations rider",
+      "owner": "Lena",
+      "days": 16,
+      "status": "Open",
+      "contact": "Rosalind Achterberg",
+      "links": [
+        "Ostrander & Pike",
+        "Project Tailwind"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Board meeting",
+      "owner": "Maya",
+      "days": 23,
+      "status": "Scheduled",
+      "contact": "Desmond Varga",
+      "links": [
+        "Kessington Capital",
+        "London"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Send the monthly investor update",
+      "owner": "Maya",
+      "days": 3,
+      "status": "Open",
+      "contact": "Desmond Varga",
+      "links": [
+        "Kessington Capital"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Temperament assessments for four candidates",
+      "owner": "Tomas",
+      "days": 18,
+      "status": "Scheduled",
+      "contact": "Maeve Donnelly",
+      "links": [
+        "Fernhollow Cattery"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Juniper came from last spring's litter",
+      "owner": "Tomas",
+      "days": -30,
+      "status": "Noted",
+      "contact": "Maeve Donnelly",
+      "links": [
+        "Fernhollow Cattery",
+        "Juniper"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Recertification exam for Figaro",
+      "owner": "Tomas",
+      "days": 9,
+      "status": "Scheduled",
+      "contact": "Cornelius Baptiste",
+      "links": [
+        "Indoor Flight Standards Board",
+        "Figaro",
+        "Hangar Nine"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Comment on the draft ceiling clearance standard",
+      "owner": "Jonas",
+      "days": 12,
+      "status": "Open",
+      "contact": "Cornelius Baptiste",
+      "links": [
+        "Indoor Flight Standards Board",
+        "Costco"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Their drones are not allowed in the Linde fill plant either",
+      "owner": "Jonas",
+      "days": -9,
+      "status": "Noted",
+      "links": [
+        "Vantry Robotics",
+        "Linde"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Review their study of attention span above twelve meters",
+      "owner": "Tomas",
+      "days": 14,
+      "status": "Open",
+      "links": [
+        "Marlowe Institute for Feline Behavior",
+        "Nine Lives"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Researchers observe a training day",
+      "owner": "Tomas",
+      "days": 21,
+      "status": "Scheduled",
+      "links": [
+        "Marlowe Institute for Feline Behavior",
+        "Hangar Nine"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Agree the carrier temperature range in writing",
+      "owner": "Lena",
+      "days": 6,
+      "status": "Open",
+      "links": [
+        "Quenby Freight"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Finish Caracal HD load testing at seven kilograms",
+      "owner": "Tomas",
+      "days": 8,
+      "status": "In progress",
+      "links": [
+        "Caracal HD",
+        "Figaro",
+        "Hangar Nine"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Enforce the sixteen-hour daily rest minimum in the scheduler",
+      "owner": "Dev",
+      "days": 10,
+      "status": "In progress",
+      "links": [
+        "Project Windowsill",
+        "Fleet Console"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Wind trial, up to twenty knots",
+      "owner": "Tomas",
+      "days": 17,
+      "status": "Scheduled",
+      "links": [
+        "Project Tailwind",
+        "Kestrel Ridge",
+        "Marzipan",
+        "San Antonio"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Renew the land use permit",
+      "owner": "Lena",
+      "days": 25,
+      "status": "Open",
+      "links": [
+        "Kestrel Ridge",
+        "San Antonio"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Replace the netting on the east wall",
+      "owner": "Tomas",
+      "days": 5,
+      "status": "Open",
+      "links": [
+        "Hangar Nine",
+        "Phoenix"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Complete forty supervised hours before a first customer site",
+      "owner": "Tomas",
+      "days": 35,
+      "status": "In progress",
+      "links": [
+        "Juniper",
+        "Hangar Nine"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Booth and live demonstration",
+      "owner": "Priya",
+      "days": 40,
+      "status": "Scheduled",
+      "links": [
+        "AeroFelis Summit",
+        "Clementine",
+        "Singapore"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Submit the talk on indoor navigation",
+      "owner": "Dev",
+      "days": 11,
+      "status": "Open",
+      "links": [
+        "AeroFelis Summit",
+        "WhiskerSense"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Update the hazard log with the last quarter of flight data",
+      "owner": "Tomas",
+      "days": 13,
+      "status": "Open",
+      "links": [
+        "Nine Lives"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Fix the landing scale that reads two hundred grams heavy",
+      "owner": "Dev",
+      "days": 6,
+      "status": "Open",
+      "links": [
+        "Roost Dock",
+        "Bartleby"
+      ]
+    },
+    {
+      "company": "Amazon",
+      "type": "event",
+      "title": "Site survey at the Jacksonville fulfillment center",
+      "owner": "Priya",
+      "days": 19,
+      "status": "Scheduled",
+      "contact": "Kwabena Osei",
+      "links": [
+        "Jacksonville"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Distributor inquiry from Tokyo; no cat is cleared for international travel yet",
+      "owner": "Priya",
+      "days": -4,
+      "status": "Noted",
+      "links": [
+        "Tokyo"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Translate the harness fitting guide into French for the Paris reseller",
+      "owner": "Lena",
+      "days": 27,
+      "status": "Open",
+      "links": [
+        "Paris",
+        "Lynx 4"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Frame shipment is held at customs in Hong Kong",
+      "owner": "Tomas",
+      "days": -1,
+      "status": "Noted",
+      "contact": "Stellan Bergqvist",
+      "links": [
+        "Tallowmere Composites",
+        "Hong Kong"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Audit of the strap mill in Shanghai",
+      "owner": "Tomas",
+      "days": 45,
+      "status": "Scheduled",
+      "links": [
+        "Pellham Webbing",
+        "Shanghai"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Warehouse operator in Dubai asked for the heat limits; none are published yet",
+      "owner": "Priya",
+      "days": -6,
+      "status": "Noted",
+      "links": [
+        "Dubai",
+        "Project Tailwind"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Check quarantine rules before quoting the Sydney inquiry",
+      "owner": "Lena",
+      "days": 15,
+      "status": "Open",
+      "links": [
+        "Sydney"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Cold storage demonstration for a Toronto grocer",
+      "owner": "Jonas",
+      "days": 31,
+      "status": "Scheduled",
+      "links": [
+        "Toronto",
+        "Bartleby"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Reply to the Mumbai distributor about humidity ratings in the monsoon",
+      "owner": "Priya",
+      "days": 9,
+      "status": "Open",
+      "links": [
+        "Mumbai"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Hangar roof passed forty degrees; afternoon sessions moved to mornings",
+      "owner": "Tomas",
+      "days": -12,
+      "status": "Noted",
+      "links": [
+        "Hangar Nine",
+        "Phoenix"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Arrange the import permit to bring Clementine to Singapore",
+      "owner": "Lena",
+      "days": 20,
+      "status": "Open",
+      "links": [
+        "Clementine",
+        "AeroFelis Summit",
+        "Singapore"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Team offsite",
+      "owner": "Maya",
+      "days": 60,
+      "status": "Scheduled",
+      "links": [
+        "Kitty Hawk"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Kuching tourism board proposed a sponsorship; declined for now",
+      "owner": "Priya",
+      "days": -13,
+      "status": "Noted",
+      "links": [
+        "Kuching"
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Fernhollow suggested recruiting on Aoshima; the Standards Board does not certify island cats",
+      "owner": "Tomas",
+      "days": -9,
+      "status": "Noted",
+      "links": [
+        "Fernhollow Cattery",
+        "Indoor Flight Standards Board",
+        "Aoshima"
+      ]
+    },
+    {
+      "type": "task",
+      "title": "Answer the Istanbul airport inquiry about hangar inspections",
+      "owner": "Jonas",
+      "days": 12,
+      "status": "Open",
+      "links": [
+        "Istanbul"
+      ]
+    },
+    {
+      "type": "event",
+      "title": "Field study of cats at altitude",
+      "owner": "Tomas",
+      "days": 50,
+      "status": "Scheduled",
+      "links": [
+        "Marlowe Institute for Feline Behavior",
+        "Catskills"
+      ]
+    },
+    {
+      "company": "Netflix",
+      "type": "event",
+      "title": "Meet the Los Angeles production crew on set",
+      "owner": "Priya",
+      "days": 24,
+      "status": "Scheduled",
+      "contact": "Isadora Quintanilla",
+      "links": [
+        "Los Angeles"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Brindlewood Veterinary Partners",
+      "kind": "org",
+      "detail": "Veterinary group",
+      "description": "Veterinary practice that gives Catfly's cats their flight physicals and signs off each one as fit to fly.",
+      "aliases": [
+        "Brindlewood Veterinary Partners",
+        "Brindlewood Veterinary",
+        "Brindlewood"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Tallowmere Composites",
+      "kind": "org",
+      "detail": "Supplier · carbon frames",
+      "description": "Makes the carbon fiber frames for both harness models.",
+      "aliases": [
+        "Tallowmere Composites",
+        "Tallowmere"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Pellham Webbing",
+      "kind": "org",
+      "detail": "Supplier · straps",
+      "description": "Weaves the chest and belly straps. Every new weave has to pass a claw abrasion test.",
+      "aliases": [
+        "Pellham Webbing",
+        "Pellham"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Ostrander & Pike",
+      "kind": "org",
+      "detail": "Insurance broker",
+      "description": "Places Catfly's liability and animal mortality coverage.",
+      "aliases": [
+        "Ostrander & Pike",
+        "Ostrander and Pike"
+      ],
+      "weak_aliases": [
+        "Ostrander"
+      ]
+    },
+    {
+      "name": "Kessington Capital",
+      "kind": "org",
+      "detail": "Investor",
+      "description": "Led Catfly's last funding round and holds a board seat.",
+      "aliases": [
+        "Kessington Capital",
+        "Kessington"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Fernhollow Cattery",
+      "kind": "org",
+      "detail": "Breeder",
+      "description": "Breeder that Catfly recruits from. Candidates are assessed for temperament before they are offered a place.",
+      "aliases": [
+        "Fernhollow Cattery",
+        "Fernhollow"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Indoor Flight Standards Board",
+      "kind": "org",
+      "detail": "Standards body",
+      "description": "Sets the rules for animal flight inside buildings and examines each cat for certification.",
+      "aliases": [
+        "Indoor Flight Standards Board",
+        "Flight Standards Board"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Vantry Robotics",
+      "kind": "org",
+      "detail": "Competitor",
+      "description": "Sells inspection drones to the same buyers. Cheaper per unit; cannot work in spaces where rotors alone are not allowed.",
+      "aliases": [
+        "Vantry Robotics",
+        "Vantry"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Marlowe Institute for Feline Behavior",
+      "kind": "org",
+      "detail": "Research partner",
+      "description": "University-affiliated lab that studies how cats attend to tasks at height.",
+      "aliases": [
+        "Marlowe Institute for Feline Behavior",
+        "Marlowe Institute"
+      ],
+      "weak_aliases": [
+        "Marlowe"
+      ]
+    },
+    {
+      "name": "Quenby Freight",
+      "kind": "org",
+      "detail": "Carrier",
+      "description": "Moves cats, harnesses and docks between sites in climate-controlled vehicles.",
+      "aliases": [
+        "Quenby Freight",
+        "Quenby"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Bartleby",
+      "kind": "cat",
+      "detail": "Cat · Maine Coon · 7.4 kg",
+      "description": "Senior flyer, 412 flight hours. Rated for cold storage. Flies the Caracal HD.",
+      "aliases": [
+        "Bartleby"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Clementine",
+      "kind": "cat",
+      "detail": "Cat · Abyssinian · 3.6 kg",
+      "description": "Night inventory specialist, 288 flight hours. The lightest cat on the roster; flies the Lynx 4.",
+      "aliases": [
+        "Clementine"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Figaro",
+      "kind": "cat",
+      "detail": "Cat · Norwegian Forest · 6.9 kg",
+      "description": "Heavy-lift flyer, 301 flight hours. Certification is due for renewal.",
+      "aliases": [
+        "Figaro"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Juniper",
+      "kind": "cat",
+      "detail": "Cat · Bengal · 4.2 kg",
+      "description": "Trainee from Fernhollow Cattery. Not yet cleared for customer sites.",
+      "aliases": [
+        "Juniper"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Marzipan",
+      "kind": "cat",
+      "detail": "Cat · Siberian · 5.8 kg",
+      "description": "The only cat rated for outdoor work, 196 flight hours.",
+      "aliases": [
+        "Marzipan"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Mochi",
+      "kind": "cat",
+      "detail": "Cat · Devon Rex · 3.1 kg",
+      "description": "Cleanroom rated: low shedding. 154 flight hours.",
+      "aliases": [
+        "Mochi"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Pistachio",
+      "kind": "cat",
+      "detail": "Cat · Oriental Shorthair · 3.9 kg",
+      "description": "Grounded pending a follow-up physical. 230 flight hours.",
+      "aliases": [
+        "Pistachio"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Ptolemy",
+      "kind": "cat",
+      "detail": "Cat · Sphynx · 4.0 kg",
+      "description": "Cleanroom and sterile-area rated: no shedding. Not suited to cold sites. 173 flight hours.",
+      "aliases": [
+        "Ptolemy"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Lynx 4",
+      "kind": "product",
+      "detail": "Product · harness",
+      "description": "Catfly's standard flying harness, for cats up to five kilograms.",
+      "aliases": [
+        "Lynx 4"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Caracal HD",
+      "kind": "product",
+      "detail": "Product · harness",
+      "description": "Heavy-lift flying harness for cats over five kilograms, with a flame-resistant option.",
+      "aliases": [
+        "Caracal HD",
+        "Caracal"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Roost Dock",
+      "kind": "product",
+      "detail": "Product · dock",
+      "description": "Charging and rest station. Heated, with a scale that logs each cat's weight on landing.",
+      "aliases": [
+        "Roost Dock"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Fleet Console",
+      "kind": "product",
+      "detail": "Product · software",
+      "description": "Scheduling and telemetry software for customers: rosters, flight logs, rest hours and harness faults.",
+      "aliases": [
+        "Fleet Console"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "WhiskerSense",
+      "kind": "product",
+      "detail": "Product · sensor",
+      "description": "Obstacle sensor array mounted at the front of the harness.",
+      "aliases": [
+        "WhiskerSense",
+        "Whisker Sense"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Project Windowsill",
+      "kind": "project",
+      "detail": "Catfly project",
+      "description": "Rest compliance: the scheduler must leave every cat sixteen hours of rest a day.",
+      "aliases": [
+        "Project Windowsill",
+        "Windowsill"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Project Tailwind",
+      "kind": "project",
+      "detail": "Catfly project",
+      "description": "Certification for outdoor operations, starting with wind limits.",
+      "aliases": [
+        "Project Tailwind",
+        "Tailwind"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Nine Lives",
+      "kind": "project",
+      "detail": "Catfly project",
+      "description": "The safety case: every hazard, its mitigation and the flight data behind it.",
+      "aliases": [
+        "Nine Lives"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Hangar Nine",
+      "kind": "site",
+      "detail": "Catfly site",
+      "description": "Catfly's training hangar, where cats log supervised hours and harnesses are load tested.",
+      "aliases": [
+        "Hangar Nine",
+        "Hangar 9"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Kestrel Ridge",
+      "kind": "site",
+      "detail": "Catfly site",
+      "description": "Leased outdoor test range used for wind trials.",
+      "aliases": [
+        "Kestrel Ridge"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "AeroFelis Summit",
+      "kind": "event",
+      "detail": "Trade show",
+      "description": "Annual conference for the animal flight industry.",
+      "aliases": [
+        "AeroFelis Summit",
+        "AeroFelis",
+        "Aero Felis"
+      ],
+      "weak_aliases": []
+    },
+    {
+      "name": "Loading Dock Expo",
+      "kind": "event",
+      "detail": "Trade show",
+      "description": "Warehouse automation trade show.",
+      "aliases": [
+        "Loading Dock Expo"
+      ],
+      "weak_aliases": []
+    }
+  ]
+}

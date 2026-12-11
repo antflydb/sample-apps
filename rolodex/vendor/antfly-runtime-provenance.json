@@ -1,0 +1,16 @@
+{
+  "package": "@antfly/web",
+  "clientVersion": "0.4.0",
+  "archive": "antfly-web-runtime.tar.gz",
+  "archiveSha256": "59cff381e3d395094fe188abb9aaf6197d3bb41e7bdc466c4fef99ce1e32d44b",
+  "runtimeId": "3ba2f2cf4df3af2a5a8e88eb3e7123c1778b7a09228fe85814322d5582aa85b6",
+  "sourceFingerprint": "734517ee68dea647f0ef17e38a3dfef1f2cc4d501d84b9cf8e987b755d16ba5e",
+  "zigVersion": "0.17.0",
+  "source": "https://github.com/antflydb/antfly",
+  "revision": "651e871d94a64a5a100a963ff435d33b3fb74493",
+  "branch": "feat/browser-whisper-prompt",
+  "cpuWasmSha256": "4aa0e7ed766ce16ebe8e84359f2af72e64a6d92737d5d914824263ca151c0757",
+  "webgpuWasmSha256": "5d878a4d069fbac4f14b48eaaecc879f1faa1dbe5cf1ea449864fdd4fdd8f21b",
+  "provenance": "Client, runtime JavaScript, shaders and both WASM profiles copied unmodified from a local build of that revision by vendor_antfly_runtime.py. Not a release.",
+  "license": "Apache-2.0; bundled dependency notices are in archive licenses/"
+}
