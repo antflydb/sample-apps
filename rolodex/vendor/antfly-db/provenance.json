@@ -1,0 +1,12 @@
+{
+  "artifact": "antfly.wasm",
+  "sha256": "aaeed46815dd4235f5d648c880954ccd9fd12c858d141395508a592c1b018b1e",
+  "source": "https://github.com/antflydb/antfly",
+  "revision": "9ff9c330a75f9e2b4ce7d7d45f07bab8f1b8d054",
+  "zigVersion": "0.17.0",
+  "command": "cd zig && python3 tools/run_bounded_zig_build.py --zig zig --max-rss-cap 25769803776 -- build wasm -Dmetal=false -j1",
+  "output": "zig/zig-out/antfly-wasm/{antfly.wasm,antfly_embedded_wasm_client.mjs}",
+  "built": "2026-12-04, macOS arm64, clean detached worktree at main",
+  "note": "Same revision as the browser inference runtime in antfly-web-runtime.tar.gz. The build also emits antfly_embedded_opfs_fs.mjs (OPFS file system binding); this demo does not use it and keeps the database in memory.",
+  "license": "Apache-2.0; see LICENSE and THIRD_PARTY_NOTICES.md"
+}

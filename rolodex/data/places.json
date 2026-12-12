@@ -1,0 +1,284 @@
+[
+ {
+  "name": "New York",
+  "detail": "City · New York, United States",
+  "description": "The most populous city in the United States and its financial center, home to the New York Stock Exchange and Nasdaq.",
+  "aliases": [
+   "New York",
+   "New York City",
+   "NYC"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Los Angeles",
+  "detail": "City · California, United States",
+  "description": "The second most populous U.S. city and the center of the country's film and television industry. The adjacent ports of Los Angeles and Long Beach are the busiest container port complex in the country.",
+  "aliases": [
+   "Los Angeles"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Chicago",
+  "detail": "City · Illinois, United States",
+  "description": "The third most populous U.S. city, on Lake Michigan. It is a hub for rail freight, air travel and commodities trading.",
+  "aliases": [
+   "Chicago"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Houston",
+  "detail": "City · Texas, United States",
+  "description": "The most populous city in Texas and the center of the U.S. oil and gas industry, with a large port and NASA's Johnson Space Center.",
+  "aliases": [
+   "Houston"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Phoenix",
+  "detail": "City · Arizona, United States",
+  "description": "The capital of Arizona and one of the five most populous U.S. cities, in the Sonoran Desert. The area is a center of semiconductor manufacturing.",
+  "aliases": [
+   "Phoenix"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Philadelphia",
+  "detail": "City · Pennsylvania, United States",
+  "description": "The most populous city in Pennsylvania, where the Declaration of Independence and the U.S. Constitution were signed. The region has a large pharmaceutical and health care industry.",
+  "aliases": [
+   "Philadelphia"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "San Antonio",
+  "detail": "City · Texas, United States",
+  "description": "A city in south-central Texas, site of the Alamo, with a large military presence.",
+  "aliases": [
+   "San Antonio"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "San Diego",
+  "detail": "City · California, United States",
+  "description": "A city on the Pacific coast at the Mexican border, with a major naval base and large biotechnology and wireless industries.",
+  "aliases": [
+   "San Diego"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Dallas",
+  "detail": "City · Texas, United States",
+  "description": "A city in north Texas. With Fort Worth it anchors one of the largest U.S. metropolitan areas, a center for corporate headquarters, telecommunications and air travel.",
+  "aliases": [
+   "Dallas"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Jacksonville",
+  "detail": "City · Florida, United States",
+  "description": "A city in northeast Florida, the largest by land area in the contiguous United States, with a deep-water port and a logistics industry.",
+  "aliases": [
+   "Jacksonville"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "London",
+  "detail": "City · United Kingdom",
+  "description": "The capital of the United Kingdom and one of the world's largest financial centers.",
+  "aliases": [
+   "London"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Tokyo",
+  "detail": "City · Japan",
+  "description": "The capital of Japan and the center of the world's most populous metropolitan area.",
+  "aliases": [
+   "Tokyo"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Paris",
+  "detail": "City · France",
+  "description": "The capital and most populous city of France.",
+  "aliases": [
+   "Paris"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Singapore",
+  "detail": "City-state · Southeast Asia",
+  "description": "An island city-state at the tip of the Malay Peninsula, with one of the world's busiest container ports and many regional headquarters.",
+  "aliases": [
+   "Singapore"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Hong Kong",
+  "detail": "City · China",
+  "description": "A special administrative region of China on the Pearl River Delta, and a major financial center and port.",
+  "aliases": [
+   "Hong Kong"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Shanghai",
+  "detail": "City · China",
+  "description": "China's most populous city, at the mouth of the Yangtze, with the world's busiest container port.",
+  "aliases": [
+   "Shanghai"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Dubai",
+  "detail": "City · United Arab Emirates",
+  "description": "The most populous city in the United Arab Emirates, a trade and aviation hub on the Persian Gulf.",
+  "aliases": [
+   "Dubai"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Sydney",
+  "detail": "City · Australia",
+  "description": "Australia's most populous city and the capital of New South Wales.",
+  "aliases": [
+   "Sydney"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Toronto",
+  "detail": "City · Canada",
+  "description": "Canada's most populous city, the capital of Ontario and the country's financial center.",
+  "aliases": [
+   "Toronto"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Mumbai",
+  "detail": "City · India",
+  "description": "India's financial capital, on the country's west coast, home to its main stock exchanges.",
+  "aliases": [
+   "Mumbai"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Bentonville",
+  "detail": "City · Arkansas, United States",
+  "description": "A city in northwest Arkansas, where Walmart has its headquarters.",
+  "aliases": [
+   "Bentonville"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Issaquah",
+  "detail": "City · Washington, United States",
+  "description": "A city east of Seattle, where Costco has its headquarters.",
+  "aliases": [
+   "Issaquah"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Atlanta",
+  "detail": "City · Georgia, United States",
+  "description": "The capital of Georgia, home to the headquarters of Coca-Cola and Home Depot and to one of the world's busiest passenger airports.",
+  "aliases": [
+   "Atlanta"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Indianapolis",
+  "detail": "City · Indiana, United States",
+  "description": "The capital of Indiana, where Eli Lilly has its headquarters, and the site of the Indianapolis 500.",
+  "aliases": [
+   "Indianapolis"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "North Chicago",
+  "detail": "City · Illinois, United States",
+  "description": "A city on Lake Michigan in Lake County, Illinois, north of Chicago. AbbVie has its headquarters there, next to Naval Station Great Lakes.",
+  "aliases": [
+   "North Chicago"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Gulf Coast",
+  "detail": "Region · United States",
+  "description": "The U.S. coastline along the Gulf of Mexico, from Texas to Florida, with a large share of the country's refineries and petrochemical plants.",
+  "aliases": [
+   "Gulf Coast"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Kitty Hawk",
+  "detail": "Town · North Carolina, United States",
+  "description": "A town on North Carolina's Outer Banks. The Wright brothers made the first powered airplane flights nearby in 1903.",
+  "aliases": [
+   "Kitty Hawk"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Kuching",
+  "detail": "City · Malaysia",
+  "description": "The capital of Sarawak, on the island of Borneo. Its name resembles the Malay word for cat, and the city has cat statues and a cat museum.",
+  "aliases": [
+   "Kuching"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Aoshima",
+  "detail": "Island · Japan",
+  "description": "A small island in Ehime Prefecture, known as a cat island: its cats have far outnumbered its few residents.",
+  "aliases": [
+   "Aoshima"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Istanbul",
+  "detail": "City · Türkiye",
+  "description": "Türkiye's most populous city, on both sides of the Bosphorus. It is known for the street cats its residents look after.",
+  "aliases": [
+   "Istanbul"
+  ],
+  "weak_aliases": []
+ },
+ {
+  "name": "Catskills",
+  "detail": "Region · New York, United States",
+  "description": "A mountain region in southeastern New York State, north of New York City, and a long-established resort area.",
+  "aliases": [
+   "Catskills",
+   "Catskill Mountains"
+  ],
+  "weak_aliases": []
+ }
+]

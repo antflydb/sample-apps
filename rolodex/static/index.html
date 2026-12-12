@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f2a37">
+  <title>Standup Rolodex</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f2a37'/%3E%3Cpath d='M9 10h14v12H9z M9 14h14 M13 10v-2 M19 10v-2' fill='none' stroke='%23f2c879' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand" href="./">Standup Rolodex</a>
+    <form id="search-form" class="search" role="search">
+      <input id="search-input" type="search" placeholder="Search the rolodex…" aria-label="Search the rolodex" autocomplete="off" disabled>
+    </form>
+    <span id="db-status" class="db-status" role="status">Opening Antfly…</span>
+    <button id="models-button" class="text-button" aria-controls="models-panel" aria-expanded="true">Models &amp; storage</button>
+  </header>
+  <div id="connection-banner" class="connection-banner" role="alert" hidden></div>
+  <main class="workspace">
+    <section class="cards-panel" aria-label="Rolodex entries mentioned so far">
+      <div id="cards-empty" class="cards-empty">
+        <h1>Nobody mentioned yet</h1>
+        <p>Load the models and start the microphone. When someone names one of fifty large companies, a contact, a city, or anything else Catfly keeps records on, its entry appears here with what is open. Names on a card open their own cards, and a day, month or quarter shows what falls in it.</p>
+        <p class="fiction">Catfly, its contacts, its cats and its records are invented for this sample. The fifty company descriptions are real.</p>
+      </div>
+      <ol id="card-list" class="card-list"></ol>
+    </section>
+    <aside class="side-panel" aria-label="Models and transcript">
+      <section id="models-panel" class="models-panel" aria-labelledby="models-heading" data-state="unloaded">
+        <div class="models-heading"><h2 id="models-heading">Local models</h2><button id="close-models" class="icon-button" aria-label="Close models panel">×</button></div>
+        <p class="panel-copy">Speech recognition and name recognition run in this tab. Audio and transcripts are never uploaded.</p>
+        <ul id="model-list" class="model-list" aria-label="Model identities and file sizes"></ul>
+        <p id="model-download-size" class="storage-summary">Reading model file sizes…</p>
+        <p id="model-status" class="model-status" role="status" aria-live="polite">Models are not loaded.</p>
+        <progress id="model-progress" hidden aria-label="Model download and load progress"></progress>
+        <div class="model-actions"><button id="load-models" class="primary-button" disabled>Download &amp; load models</button><button id="cancel-load" class="secondary-button" hidden>Cancel loading</button><button id="unload-models" class="secondary-button" disabled>Unload from RAM</button><button id="delete-model-cache" class="secondary-button" disabled>Delete cached model files</button></div>
+        <p id="model-error" class="inline-error" role="alert" hidden></p>
+      </section>
+      <div class="panel-heading"><h2>Transcript</h2><span id="event-count" class="count-badge">0</span><span id="live-indicator" class="live-indicator" hidden><span></span> LIVE</span></div>
+      <div id="notes-scroll" class="notes-scroll"><p id="empty-copy" class="empty-copy">No transcript yet.</p><ol id="event-list" class="event-list" aria-label="Transcript and rolodex lookups"></ol></div>
+    </aside>
+  </main>
+  <footer class="transport">
+    <div class="source-info"><div id="source-title" class="source-title">No audio source</div><div id="source-detail" class="source-detail">Microphone or local file · live capture · 1×</div></div>
+    <div class="capture-controls">
+      <div class="input-row"><button id="start-mic" class="primary-button" disabled>Start microphone</button><label class="file-picker" for="audio-file">Choose audio file<input id="audio-file" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac,.webm"></label><button id="start-file" class="secondary-button" disabled>Play file live · 1×</button><div id="mic-level" class="mic-level" aria-label="Audio input level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span id="capture-time" class="time">0:00</span><button id="stop-capture" class="secondary-button" disabled>Stop &amp; flush</button><button id="new-session" class="secondary-button">New session</button></div>
+      <p id="capture-status" class="analysis-status" role="status">Load models to enable audio capture.</p>
+    </div>
+    <div class="session-status"><span id="status-dot" class="status-dot"></span><div><strong id="status-title">Models unloaded</strong><span id="status-detail"></span></div></div>
+  </footer>
+  <audio id="audio" preload="none" aria-label="Local audio file playback"></audio>
+</body>
+</html>
