@@ -50,7 +50,7 @@ The dictionary is the whole rolodex. A text prompt, the usual way to give Whispe
 No release ships either Antfly piece yet, so both are vendored builds. Each records its revision in a provenance file.
 
 - **Database.** `vendor/antfly-db/antfly.wasm.gz` (16 MB, 56 MB unpacked) is Antfly's embedded database for the browser, built with `zig build wasm`. The page keeps the database in memory and rebuilds it on each load (about 0.3 s).
-- **Inference runtime.** `vendor/antfly-web-runtime.tar.gz` (19 MB) holds the `@antfly/web` client, its runtime and the CPU and WebGPU WASM builds. The Whisper `dictionary` option comes from [antflydb/antfly#2073](https://github.com/antflydb/antfly/pull/2073). `python3 vendor_antfly_runtime.py <antfly checkout>` re-vendors it from a checkout that has already built the web package and both WASM profiles; it does not build anything itself.
+- **Inference runtime.** `vendor/antfly-web-runtime.tar.gz` (19 MB) holds the `@antfly/web` client, its runtime and the CPU and WebGPU WASM builds. The Whisper `dictionary` biasing is not on Antfly's main branch yet: it is on the `feat/browser-whisper-prompt` branch at the revision in `vendor/antfly-runtime-provenance.json`, which builds on [antflydb/antfly#2073](https://github.com/antflydb/antfly/pull/2073). `python3 vendor_antfly_runtime.py <antfly checkout>` re-vendors it from a checkout that has already built the web package and both WASM profiles; it does not build anything itself.
 
 ## Measured
 
